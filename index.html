@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loveing Home - Pet Care Services</title>
+    <meta name="description" content="We take care of your lovely pet with our dedicated team, providing love and attention.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Zilla+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo-removebg-preview.png" alt="Paw Logo" class="logo-icon">
+                <span class="logo-text">Loveing Home</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact us</a></li>
+            </ul>
+
+            <button class="btn-signin" id="btn-signin">Sign in</button>
+             <button class="btn-dark-mode" id="dark-mode-toggle" aria-label="Toggle Dark Mode">
+    <img src="Images/dark.png" alt="Dark Mode" class="mode-icon">
+</button>
+
+                    <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+
+
+   
+
+
+
+    <section id="home" class="hero">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <h1>We take care of your lovely pet with our dedicated team, providing love and attention.</h1>
+
+                <button class="btn-gold" id="btn-see-more">See more</button>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="golden-circle"></div>
+
+                <img src="images/dog-removebg-preview.png" alt="Happy Golden Retriever" class="dog-image">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="packages" class="packages">
+
+        <h2 class="section-title">Packages</h2>
+
+        <div class="packages-grid">
+
+            <div class="package-card" onclick="scrollToContact()">
+
+                <img src="images/dog.png" alt="Premium Package" class="package-icon-img">
+
+                <h3>Premium</h3>
+
+                <p>Four walks/activities per day, private grass area, daily updates/photos, treats (as agreed with the owner).</p>
+
+            </div>
+
+            <div class="package-card" onclick="scrollToContact()">
+
+                <img src="images/dog (1).png" alt="Classic Package" class="package-icon-img">
+
+                <h3>Classic</h3>
+
+                <p>Three walks/activities per day indoor playroom, Zen Zone, grooming session.</p>
+
+            </div>
+
+            <div class="package-card" onclick="scrollToContact()">
+
+                <img src="images/dog (2).png" alt="Days Package" class="package-icon-img">
+
+                <h3>Days</h3>
+
+                <p>Two walks per day, outdoor play area, agility course sand digging pit.</p>
+
+            </div>
+
+            <div class="package-card" onclick="scrollToContact()">
+
+                <img src="images/pet.png" alt="Custom Package" class="package-icon-img">
+
+                <h3>Custom</h3>
+
+                <p>Available for longer stays or special requirements</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="facilities" class="facilities">
+
+        <h2 class="section-title">Facilities</h2>
+
+        <div class="facilities-grid">
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/spa.png" alt="Grooming" class="facility-icon-img">
+
+                <h3>Grooming parlour and spa</h3>
+
+            </div>
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/snowflake.png" alt="Rooms" class="facility-icon-img">
+
+                <h3>Rooms with underfloor heating/cooling and TV</h3>
+
+            </div>
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/driver.png" alt="Chauffeur" class="facility-icon-img">
+
+                <h3>Chauffeur 'collect and return' service</h3>
+
+            </div>
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/cctv-camera.png" alt="Security" class="facility-icon-img">
+
+                <h3>Secure outdoor paddocks</h3>
+
+            </div>
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/24-hours.png" alt="24 Hours" class="facility-icon-img">
+
+                <h3>24-hour on-call veterinary services</h3>
+
+            </div>
+
+            <div class="facility-card" onclick="scrollToContact()">
+
+                <img src="images/menu.png" alt="Other" class="facility-icon-img">
+
+                <h3>Other facilities:</h3>
+
+                <p>Pet watch, woodland walks, private grass areas, indoor play barn.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="about" class="about">
+
+        <h2 class="section-title">About</h2>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <p><em>Welcome to Loving Home, where we provide a modern, safe, and engaging environment for your pets. Our mission is to ensure every pet feels loved comfortable, and happy during their stay.</em></p>
+
+                <p><em>We offer professional grooming and spa treatments, training programs and tailored care plans.</em></p>
+
+                <p><em>Our facilities include secure outdoor paddocks, indoor play areas, private grass zones, and woodland walking paths to keep your pets active and entertained.</em></p>
+
+            </div>
+
+            <div class="about-image">
+
+                <img src="images/about.png" alt="Woman with Golden Retriever">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Contact us</h2>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+
+            <input type="text" name="name" placeholder="Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <textarea name="message" placeholder="Message" rows="6" required></textarea>
+
+            <button type="submit" class="btn-gold">Submit</button>
+
+        </form>
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-section footer-logo">
+
+                <span class="logo-text-footer">Loveing Home</span>
+
+                <img src="images/dog-house.png" alt="Logo" class="footer-paw">
+
+                <p>caring for your dog safely and comfortably.</p>
+
+            </div>
+
+
+
+            <div class="footer-section">
+
+                <ul>
+
+                    <li><a href="#">• Terms of Use</a></li>
+
+                    <li><a href="#">• Refund Policy</a></li>
+
+                    <li><a href="#">• Members Conduct</a></li>
+
+                    <li><a href="#">• FAQs</a></li>
+
+                    <li><a href="#">• Adoption Terms</a></li>
+
+                    <li><a href="#">• Consultation Terms</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div class="footer-section">
+
+                <h4>Top Services</h4>
+
+                <ul>
+
+                    <li><a href="#">• Professional Grooming & Spa</a></li>
+
+                    <li><a href="#">• Heated/Cooled Luxury Rooms</a></li>
+
+                    <li><a href="#">• Secure Outdoor Play Areas</a></li>
+
+                    <li><a href="#">• Chauffeur Pick-Up & Drop-Off</a></li>
+
+                    <li><a href="#">• Woodland Walks</a></li>
+
+                    <li><a href="#">• 24/7 Veterinary Support</a></li>
+
+                    <li><a href="#">• Personalized Care Packages</a></li>
+
+                </ul>
+
+            </div>
+
+           
+
+            <div class="footer-section">
+
+                <h4>Careers</h4>
+
+                <ul>
+
+                    <li><a href="#">• Warranty Policy</a></li>
+
+                    <li><a href="#">• Terms of Use</a></li>
+
+                    <li><a href="#">• Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2025 Lovely Home. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+
+   
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
